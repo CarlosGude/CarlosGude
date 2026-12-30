@@ -1,4 +1,3 @@
-
 # Hi, I'm Carlos 👋
 
 **Symfony lover. TDD crazy. API-cultor** (*apicultor* is Spanish for beekeeper; I collect APIs instead 🐝). **Saiyan pride.**
@@ -16,7 +15,7 @@ I like getting those systems back under control, **making them safe to change wi
 A few things I've done in production:
 
 - Took a legacy core from **PHPStan level 5 to 9**, cut its baseline by **93%**, and revived a broken suite to **2,100+ passing tests**.
-- Migrated **100+ endpoints** from PHP 7.4 / Symfony 4 to PHP 8.3 / Symfony 6 with **zero downtime**.
+- Led the **zero-downtime migration** of a legacy system from PHP 7.4 / Symfony 4 to PHP 8.2 / Symfony 6.
 - Designed a messaging layer handling **300,000+ rider-position messages/min**.
 
 ## My proudest project: [IntegrationEngine](https://github.com/CarlosGude/integrationEngine)
